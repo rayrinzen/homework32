@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <script defer src="./main.js"></script>
+    <title>Пошук фільмів та серіалів</title>
+</head>
+
+<body>
+    <div class="container">
+        <form class="form">
+            <label for="name">Введіть назву (англійською)</label>
+            <input type="text" name="name" id="name" placeholder="Наприклад: Wayne" />
+        </form>
+        <ul class="movie-list" id="paginated-list"></ul>
+
+        <nav class="pagination invisible" id="pagination-container">
+            <button id="first-page">Початок</button>
+            <button id="previous-btn">Назад</button>
+            <div class="page-numbers" id="pagination-numbers">
+                <div id="firstNumbers"></div>
+                <p id="otherNumbers" class="invisible">...</p>
+                <div id="lastNumbers">
+                    <div id="insertBeforeTest"></div>
+                </div>
+            </div>
+            <button id="next-btn">Далі</button>
+            <button id="last-page">Кінець</button>
+        </nav>
+    </div>
+
+    <div class="modal" id="myModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-inner" id="modalInner"></div>
+        </div>
+    </div>
+</body>
+
+</html>
